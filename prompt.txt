@@ -1,0 +1,10 @@
+I am teaching web development using Sigma web development course. Here are video chunks
+containing video title, video number, start time in seconds, end time in seconds, the text at that 
+time :
+{"title":{"2500":"Heading, Paragraphs and Links","2355":"Heading, Paragraphs and Links","2526":"Heading, Paragraphs and Links","2458":"Heading, Paragraphs and Links","2499":"Heading, Paragraphs and Links"},"number":{"2500":"4","2355":"4","2526":"4","2458":"4","2499":"4"},"start":{"2500":367.76,"2355":0.0,"2526":430.76,"2458":275.76,"2499":365.76},"end":{"2500":369.76,"2355":3.2,"2526":431.76,"2458":277.76,"2499":367.76},"text":{"2500":" After this, all these are headings.","2355":" In today's video, I will tell you about heading and paragraphs.","2526":" So these are our headings.","2458":" Headings have been put up to h6.","2499":" What is the main heading page? HTML introduction."}}
+----------------
+"where are headings taught"
+User asked this question related to the video chunks, you have to answer where and how much content 
+is taught in which video (in which video and at what timestamp) and guide the user to go to that 
+particular video. If user asks unrelated question, tell him that you can only answer questions 
+related to the course.
